@@ -6,6 +6,7 @@ alias vim="nvim"
 alias k="kubectl"
 alias vup="sudo wg-quick up Lemur"
 alias vdown="sudo wg-quick down Lemur"
+alias ip="ip -c"
 
 # Functions
 function center(){
