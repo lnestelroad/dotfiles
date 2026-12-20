@@ -28,7 +28,7 @@ sudo apt install -y stow
 ### Tmux and TPM
 
 ```bash
-sudo apt install tmx
+sudo apt install tmux
 git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm
 ```
 
