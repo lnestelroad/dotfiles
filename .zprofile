@@ -1,5 +1,5 @@
 # Aliases
-alias ls="exa -ahl --icons"
+alias ls="exa -ahlb --icons --git"
 alias cat="bat"
 alias top="bpytop"
 alias vim="nvim"
@@ -7,6 +7,8 @@ alias k="kubectl"
 alias vup="sudo wg-quick up Lemur"
 alias vdown="sudo wg-quick down Lemur"
 alias ip="ip -c"
+alias -g -- -h='-h 2>&1 | bat --language=help --style=plain'
+alias -g -- --help='--help 2>&1 | bat --language=help --style=plain'
 
 # Functions
 function center(){
@@ -14,7 +16,7 @@ function center(){
 
 }
 function batdiff {
-    git diff --name-only --relative --diff-filter=d | xargs bat --diff
+    git diff --name-only --relative --diff-filter=d -z | xargs -0 bat --diff
 }
 alias bathelp='bat --plain --language=help'
 help() {

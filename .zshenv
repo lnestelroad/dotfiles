@@ -3,3 +3,4 @@ export PATH=$PATH:$HOME/.local/zig:$HOME/.opencode/bin:$HOME/.cargo/bin:/usr/loc
 export GOPATH=$HOME/.local/go
 
 export EDITOR=/usr/local/bin/nvim
+export MANPAGER="bat -plman"
