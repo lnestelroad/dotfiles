@@ -7,8 +7,8 @@ alias k="kubectl"
 alias vup="sudo wg-quick up Lemur"
 alias vdown="sudo wg-quick down Lemur"
 alias ip="ip -c"
-alias -g -- -h='-h 2>&1 | bat --language=help --style=plain'
-alias -g -- --help='--help 2>&1 | bat --language=help --style=plain'
+alias -g -- -h='-h 2>&1 | bat --language=help --style=plain --paging=never'
+alias -g -- --help='--help 2>&1 | bat --language=help --style=plain --paging=never'
 
 # Functions
 function center(){
